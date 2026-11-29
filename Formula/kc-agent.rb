@@ -5,21 +5,21 @@
 class KcAgent < Formula
   desc "Local agent for KubeStellar Console: browser to kubeconfig"
   homepage "https://github.com/kubestellar/console"
-  version "0.3.44-nightly.20261128"
+  version "0.3.44-nightly.20261129"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/kubestellar/console/releases/download/v0.3.44-nightly.20261128/kc-agent_0.3.44-nightly.20261128_darwin_amd64.tar.gz"
-      sha256 "2a94fa9345f13233d928366424c149998b42a77659d193aa54b7268b883df697"
+      url "https://github.com/kubestellar/console/releases/download/v0.3.44-nightly.20261129/kc-agent_0.3.44-nightly.20261129_darwin_amd64.tar.gz"
+      sha256 "ee2694b484d54450451a711fcadc29e28a872c8e51971657aa11a0bdb67437c3"
 
       define_method(:install) do
         bin.install "kc-agent"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/kubestellar/console/releases/download/v0.3.44-nightly.20261128/kc-agent_0.3.44-nightly.20261128_darwin_arm64.tar.gz"
-      sha256 "7b33f72add5d5e3397cb1b9e4355d6e936561770660c7916c67d35283da8bac8"
+      url "https://github.com/kubestellar/console/releases/download/v0.3.44-nightly.20261129/kc-agent_0.3.44-nightly.20261129_darwin_arm64.tar.gz"
+      sha256 "21e0c775312b28d338d9fa09636da99d94fb7d9036d38feee4eaacc5ddf57ff6"
 
       define_method(:install) do
         bin.install "kc-agent"
@@ -29,15 +29,15 @@ class KcAgent < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kubestellar/console/releases/download/v0.3.44-nightly.20261128/kc-agent_0.3.44-nightly.20261128_linux_amd64.tar.gz"
-      sha256 "8c67c34822dc00a59dda3ca17920d5c3ddb855ca4d136d013c6637038895f7f3"
+      url "https://github.com/kubestellar/console/releases/download/v0.3.44-nightly.20261129/kc-agent_0.3.44-nightly.20261129_linux_amd64.tar.gz"
+      sha256 "1068a9287de5d0cd8aeb7bf1192e500b0d6753ddce09b78b81b086f3680df803"
       define_method(:install) do
         bin.install "kc-agent"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kubestellar/console/releases/download/v0.3.44-nightly.20261128/kc-agent_0.3.44-nightly.20261128_linux_arm64.tar.gz"
-      sha256 "bf601d4f8e59dcc39782ecd982f7faf0aa628aa20283ef259d6790b279e82910"
+      url "https://github.com/kubestellar/console/releases/download/v0.3.44-nightly.20261129/kc-agent_0.3.44-nightly.20261129_linux_arm64.tar.gz"
+      sha256 "b694528679ce014497d9a2ebc78b5645f114f46cae2eca0dadc2d7328ad442ed"
       define_method(:install) do
         bin.install "kc-agent"
       end
