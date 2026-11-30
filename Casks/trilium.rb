@@ -1,11 +1,11 @@
 cask "trilium" do
-  version "v0.107.0"
+  version "v0.108.0"
 
-  url "https://github.com/TriliumNext/Trilium/releases/download/v0.107.0/TriliumNotes-v0.107.0-macos-arm64.zip"
+  url "https://github.com/TriliumNext/Trilium/releases/download/v0.108.0/TriliumNotes-v0.108.0-macos-arm64.zip"
   name "trilium"
   desc "Build your personal knowledge base with Trilium Notes"
   homepage "https://github.com/zadam/trilium"
-  sha256 "239c5131c292256bde3d177aeb9fd5e18a5c9f7d10d5f7db678df98c7f338ecd"
+  sha256 "691dc23deb4f95e4ff61b11ebe087dbeb0184af4dcc1c2b40da6d055d49e6b53"
 
   auto_updates true
 
