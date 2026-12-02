@@ -1,11 +1,11 @@
 cask "app-monorepo-intel" do
-  version "v6.7.0"
+  version "v6.8.0"
 
-  url "https://github.com/OneKeyHQ/app-monorepo/releases/download/v6.7.0/OneKey-Wallet-6.7.0-mac-x64.dmg"
+  url "https://github.com/OneKeyHQ/app-monorepo/releases/download/v6.8.0/OneKey-Wallet-6.8.0-mac-x64.dmg"
   name "app-monorepo-intel"
   desc "Open source and community driven crypto wallet"
   homepage "https://github.com/OneKeyHQ/app-monorepo"
-  sha256 "beb4997f17d6b1dfff30dbbcbecbf0fbc76e9d69e5f79492ed7accf42fe9e309"
+  sha256 "4d1239ccc2049d7df52dfe39338e57936afaa2394f8ea64282c6da9af0bf0827"
 
   auto_updates true
 
