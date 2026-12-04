@@ -1,14 +1,14 @@
 class Surfpool < Formula
   desc "Solana Foundation's surfpool - a tool for Solana network participation"
   homepage "https://github.com/solana-foundation/surfpool"
-  version "1.8.0"
+  version "1.9.0"
 
   if Hardware::CPU.arm?
-    url "https://github.com/solana-foundation/surfpool/releases/download/v1.8.0/surfpool-darwin-arm64.tar.gz"
-    sha256 "c5d5ec8133f3f7446f643969a41d172b507140d0b496964269038d4bcf4108c3"
+    url "https://github.com/solana-foundation/surfpool/releases/download/v1.9.0/surfpool-darwin-arm64.tar.gz"
+    sha256 "b5ed3af70577d3647ee16f4d560eedd3bd2b96fa5a10918d685fab1423d81e18"
   else
-    url "https://github.com/solana-foundation/surfpool/releases/download/v1.8.0/surfpool-darwin-x64.tar.gz"
-    sha256 "a284b70d92e706cc190a60d7567d8c2f7d462cc01b0ec94902a99bf662dc71b2"
+    url "https://github.com/solana-foundation/surfpool/releases/download/v1.9.0/surfpool-darwin-x64.tar.gz"
+    sha256 "5b091a073d5b209f79db531540c51e649da21b4a15ffbe321dcdf76a1380bdda"
   end
 
   def install
