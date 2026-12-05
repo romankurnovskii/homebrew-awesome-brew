@@ -1,11 +1,11 @@
 cask "ollama" do
-  version "v0.40.19"
+  version "v0.40.21"
 
-  url "https://github.com/ollama/ollama/releases/download/v0.40.19/Ollama-darwin.zip"
+  url "https://github.com/ollama/ollama/releases/download/v0.40.21/Ollama-darwin.zip"
   name "ollama"
   desc "ollama - get up and running with Llama 2, Mistral, and other large language models locally"
   homepage "https://github.com/ollama/ollama"
-  sha256 "86ece905ada3d389e182426a77ac7dc4311c654ce578810be1a7fdfa9b9a3ef0"
+  sha256 "b5e12ce96e2d391271a1561d03a486b91691e96fd32d232c20d638fcdb509077"
 
   auto_updates true
 

@@ -1,11 +1,11 @@
 cask "astro" do
-  version "338"
+  version "340"
 
-  url "https://github.com/matteospada/astro/releases/download/338/Astro.dmg"
+  url "https://github.com/matteospada/astro/releases/download/340/Astro.dmg"
   name "astro"
   desc "Astro - App Store Optimization tool for iOS Developers | tryastro.app"
   homepage "https://github.com/matteospada/astro"
-  sha256 "338907792ea640b64332ebadb90619fb5f39369b61c1e677bfa0349661b903f8"
+  sha256 "5debe19087809c47b986f2e9550b7852a3a99898135254f503f7ca1765a40b06"
 
   auto_updates true
 

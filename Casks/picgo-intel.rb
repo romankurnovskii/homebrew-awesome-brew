@@ -1,11 +1,11 @@
 cask "picgo-intel" do
-  version "v3.0.4"
+  version "v3.0.5"
 
-  url "https://github.com/Molunerfinn/PicGo/releases/download/v3.0.4/PicGo-3.0.4-x64.dmg"
+  url "https://github.com/Molunerfinn/PicGo/releases/download/v3.0.5/PicGo-3.0.5-x64.dmg"
   name "PicGo-intel"
   desc "A simple & beautiful tool for pictures uploading built by vue-cli-electron-builder"
   homepage "https://github.com/Molunerfinn/PicGo"
-  sha256 "30893c9a1d76de348baf149ca2fe15136e33f18a4d304e6129218c3ac4206f46"
+  sha256 "8d25999fa88e73c750800d2e2926b16e45e5f4a07e39e55b3996518b8dfc981d"
 
   auto_updates true
 
