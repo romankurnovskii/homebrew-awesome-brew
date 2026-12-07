@@ -720,6 +720,10 @@
     {
       "description": "Native Homebrew GUI for macOS",
       "repo": "https://github.com/DaKiLloTh/homebrew-mead"
+    },
+    {
+      "description": "Small native Mac apps: a focus screen, a PDF reader, a stock ticker, what's playing and a day planner",
+      "repo": "https://github.com/Yvsleyen00941/homebrew-tap"
     }
   ],
   "skip": [
