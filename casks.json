@@ -724,6 +724,10 @@
     {
       "description": "Small native Mac apps: a focus screen, a PDF reader, a stock ticker, what's playing and a day planner",
       "repo": "https://github.com/Yvsleyen00941/homebrew-tap"
+    },
+    {
+      "description": "MIT-licensed native macOS menu bar dictation app for Apple silicon with on-device WhisperKit and Parakeet v3",
+      "repo": "https://github.com/conrader/homebrew-plainsay"
     }
   ],
   "skip": [
