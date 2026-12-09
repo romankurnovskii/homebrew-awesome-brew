@@ -1,11 +1,11 @@
 cask "halloy" do
-  version "2026.10"
+  version "2026.10.1"
 
-  url "https://github.com/squidowl/halloy/releases/download/2026.10/halloy.dmg"
+  url "https://github.com/squidowl/halloy/releases/download/2026.10.1/halloy.dmg"
   name "halloy"
   desc "IRC application written in Rust"
   homepage "https://github.com/squidowl/halloy"
-  sha256 "3817b63334698599ae472fd9790f0594ef5cfae68124d5775ab8025f2aab4273"
+  sha256 "ed68eff66295ae1fa950eca112a5c4221b632154e501a4960c7cf4cfa4e8e093"
 
   auto_updates true
 
