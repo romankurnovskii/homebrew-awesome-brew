@@ -5,7 +5,7 @@ cask "netpad-intel" do
   name "NetPad-intel"
   desc "Robotics visualization and debugging"
   homepage "https://github.com/tareqimbasher/NetPad"
-  sha256 "725ab3b99e61ba4328811f84096a83b8b40536cdd05e3e5c5050104905b7b460"
+  sha256 "c361095a9a15f677f3f48a264b5fed897080c8970522cca1af98d88a2ac1420c"
 
   auto_updates true
 
