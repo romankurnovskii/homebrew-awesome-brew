@@ -728,6 +728,10 @@
     {
       "description": "MIT-licensed native macOS menu bar dictation app for Apple silicon with on-device WhisperKit and Parakeet v3",
       "repo": "https://github.com/conrader/homebrew-plainsay"
+    },
+    {
+      "description": "Stenografista, a call recorder with on-device transcripts and summaries, and Fader, a menu bar mixer with per-app volume and output device, for Apple silicon Macs",
+      "repo": "https://github.com/pantafive/homebrew-tap"
     }
   ],
   "skip": [
