@@ -87,16 +87,16 @@ brew install --cask romankurnovskii/awesome-brew/<cask-name>
 brew install romankurnovskii/awesome-brew/<formula-name>
 ```
 
-Or use the GUI: **[BrewMate](https://github.com/romankurnovskii/BrewMate)** — `brew install --cask romankurnovskii/awesome-brew/brewmate`
-
 ---
 
 ## Contributing
 
-Update `casks.json` or `formula.json` with new entries. Each entry needs:
-- `repo` — GitHub repository URL
-- `description` — One-line benefit (what it does for the user)
-- `arch` / `sha` — Platform artifacts and checksums (for casks)
+Pick the list that matches how the app ships. Checksums are not something you author — they come from an upstream tap or are computed by the scripts (the one supplied hash is a formula `"sha"`, and it only saves a download).
+
+- `casks` (in `casks.json`) — the repo is a tap: `update_casks.py` clones it and copies every `.rb` from its `Casks/` verbatim, so `version` and `sha256` stay upstream-owned. Shape `{"repo", "description"}`, any number of casks; `description` is documentation only.
+- `releaseOnly` (in `casks.json`) — release-only repos: `generate_casks.py` picks the asset from the latest release (optional `"arch": {"arm" | "intel" | "universal": filename suffix}`, otherwise `.dmg`/`.zip` name heuristics), downloads it and computes the sha256 itself. Casks are named `<name>-arm` / `<name>-intel` (bare for universal) unless `"name"` is set. `description` is required — it becomes the cask's `desc`.
+- `formula` (in `formula.json`) — an entry with `arch` is generated from the latest release by `generate_formulas.py`, which downloads the asset and hashes it; a supplied `"sha"` is reused only when `"version"` equals that release tag (it skips the download, it pins nothing), and `description` becomes `desc`. An entry without `arch` is copied from the repo's `Formula/` like a tap, and an `arch` entry's `Formula/` is still copied too.
+- `skip` (either file) — upstream `.rb` filenames the update leaves alone: an existing copy is kept and never refreshed.
 
 ---
 
