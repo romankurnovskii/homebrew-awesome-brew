@@ -5,7 +5,7 @@ cask "photos-desktop" do
   name "photos-desktop"
   desc "Desktop app for ente Photos"
   homepage "https://github.com/ente-io/photos-desktop"
-  sha256 "c361095a9a15f677f3f48a264b5fed897080c8970522cca1af98d88a2ac1420c"
+  sha256 "8a7c1953abcabd0089501ec0d844cc2fd8cfdf5fca5f4fcaa3b84fae72c127a7"
 
   auto_updates true
 
