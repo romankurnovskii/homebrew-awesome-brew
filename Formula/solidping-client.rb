@@ -5,23 +5,23 @@ class SolidpingClient < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/fclairamb/solidping/releases/download/v0.67.1/sp-darwin-arm64.gz"
-      sha256 "0e00f012cac3994618c2a27cd858a28c1de201cd32cf394a6a9b5b2617cd0e92"
+      url "https://github.com/fclairamb/solidping/releases/download/v0.68.0/sp-darwin-arm64.gz"
+      sha256 "869f1245f84100edca2d78ff2c2b717049a5796b3fe972161ff6c77a17484857"
     end
     on_intel do
-      url "https://github.com/fclairamb/solidping/releases/download/v0.67.1/sp-darwin-amd64.gz"
-      sha256 "7ce8777041c7ccf99944ea093de2bb25a4e0f9d34ff6b406b5e321425a6612d6"
+      url "https://github.com/fclairamb/solidping/releases/download/v0.68.0/sp-darwin-amd64.gz"
+      sha256 "1ca94e993d6f8686d58f422e8bdf2736601bd40c9dd0c61bc2305b5b99471676"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/fclairamb/solidping/releases/download/v0.67.1/sp-linux-arm64.gz"
-      sha256 "f0f88fbe60ac158add2091594a262b309a33bc224d5a2ae0bf1ab0edf8069be6"
+      url "https://github.com/fclairamb/solidping/releases/download/v0.68.0/sp-linux-arm64.gz"
+      sha256 "45314e18753e563349826b0eba6da7c73a10d2bbe0bcf6880ee2d0050a1b0d4f"
     end
     on_intel do
-      url "https://github.com/fclairamb/solidping/releases/download/v0.67.1/sp-linux-amd64.gz"
-      sha256 "c272ea705ee68d675fb9d4db92a68ef0a3fbea02ce8b8316ee7cfa7eaae556cb"
+      url "https://github.com/fclairamb/solidping/releases/download/v0.68.0/sp-linux-amd64.gz"
+      sha256 "b04469ba98de7e81672d0926545186acdb24f0770ad49b1c279bfac1d65a4a48"
     end
   end
 

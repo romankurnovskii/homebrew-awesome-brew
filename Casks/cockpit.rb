@@ -1,18 +1,19 @@
 cask "cockpit" do
-  version "1.0.0"
-  sha256 "7c79da1430e5728548ac7591e2c3ecb7abf23182297984fa344b3cf07cd0d27e"
+  version "1.1.0"
+  sha256 "bd10d9f40e54c601037cf167d38af1bfffe140512dc06066b94f7264a3fc369e"
 
   url "https://github.com/Yvsleyen00941/Cockpit/releases/download/v#{version}/Cockpit-macOS-v#{version}.zip"
   name "Cockpit"
-  desc "Unified daily productivity heads-up display for macOS and iPadOS"
+  desc "Daily dashboard with calendar, Notion tasks, mail, music and portfolio"
   homepage "https://yorben.me/cockpit/"
 
-  depends_on macos: :sonoma
+  depends_on macos: :tahoe
 
   app "Cockpit.app"
 
   zap trash: [
-    "~/Library/Preferences/be.yorben.controlcenter.helper.plist",
-    "~/Library/Application Support/ControlCenter",
+    "~/Library/Application Support/Cockpit",
+    "~/Library/Logs/Cockpit",
+    "~/Library/Preferences/com.yorben.Cockpit.plist",
   ]
 end
