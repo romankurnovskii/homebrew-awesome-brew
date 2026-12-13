@@ -728,6 +728,10 @@
     {
       "description": "Stenografista, a call recorder with on-device transcripts and summaries, and Fader, a menu bar mixer with per-app volume and output device, for Apple silicon Macs",
       "repo": "https://github.com/pantafive/homebrew-tap"
+    },
+    {
+      "description": "SnapApp, a native Mac snipping tool (capture an area, then arrows, text, blur and OCR), and Yap, offline on-device dictation for Apple silicon",
+      "repo": "https://github.com/founden-bot/homebrew-tap"
     }
   ],
   "skip": [
