@@ -1,6 +1,6 @@
 cask "rime" do
-  version "1.1.1"
-  sha256 "15e52899b7c5f564d64a0c1a88680be3b0629d0fd56363219e1cce47f1bc1edc"
+  version "1.1.2"
+  sha256 "edc939b7a9dc52a58a0269888b0d8f7856fdb2bac5255bc3812cdaca8f2267af"
 
   url "https://github.com/Yvsleyen00941/Rime/releases/download/v#{version}/Rime-macOS-v#{version}.zip"
   name "Rime"

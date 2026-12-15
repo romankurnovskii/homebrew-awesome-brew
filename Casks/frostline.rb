@@ -1,9 +1,9 @@
 cask "frostline" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.1.1"
-  sha256 arm:   "d517fe0c69d92442e3ee5eeb91dfad1cc3a51c36a6e83ee41ec4cdc3bf8ebc6d",
-         intel: "91239d6e7a08b840e1cc47122d04d71371b752ba251834a20243b6df9ed62889"
+  version "0.1.2"
+  sha256 arm:   "c0d57999ef051893a83e6b4f7fbd630efa277e75615758131931c52be731db65",
+         intel: "982300fb20810340a75102a9f9dfa4e0ed1e869936b70edd1861bee351197c4c"
 
   url "https://github.com/Yvsleyen00941/Frostline/releases/download/v#{version}/Frostline-macOS-#{arch}-v#{version}.dmg"
   name "Frostline"

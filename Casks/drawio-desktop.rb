@@ -1,11 +1,11 @@
 cask "drawio-desktop" do
-  version "v32.8.0"
+  version "v32.8.8"
 
-  url "https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/draw.io-universal-32.8.0.dmg"
+  url "https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/draw.io-universal-32.8.8.dmg"
   name "drawio-desktop"
   desc "Official electron build of draw.io"
   homepage "https://github.com/jgraph/drawio-desktop"
-  sha256 "d946eaad93ab51250d02a53e8fc521c700e974977166f7fe7184b94afc40fb18"
+  sha256 "42f7a97de6e1c2f1619e09a08fb00782958861b6645e9a6a81a47c60e4695538"
 
   auto_updates true
 

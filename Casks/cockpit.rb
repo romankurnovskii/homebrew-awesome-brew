@@ -1,6 +1,6 @@
 cask "cockpit" do
-  version "1.1.0"
-  sha256 "bd10d9f40e54c601037cf167d38af1bfffe140512dc06066b94f7264a3fc369e"
+  version "1.1.1"
+  sha256 "e94e93867821b914ea98831cd6d41ff892421eeeba8a3ed15e6d21f4d84f1ec9"
 
   url "https://github.com/Yvsleyen00941/Cockpit/releases/download/v#{version}/Cockpit-macOS-v#{version}.zip"
   name "Cockpit"
