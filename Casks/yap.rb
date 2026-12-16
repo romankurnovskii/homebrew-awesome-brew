@@ -1,6 +1,6 @@
 cask "yap" do
-  version "0.7.89"
-  sha256 "5bead9cd74ddb47e6b910684ee32190cdbaaf6d768c32f593c32a889b4904290"
+  version "0.7.90"
+  sha256 "a38cca95a7eda9dc7611cb71afc0aa0c36bed535f23dc92addd61e1632d58523"
 
   url "https://yapapp.cc/downloads/Yap-#{version}-mac-arm64.zip"
   name "Yap"
