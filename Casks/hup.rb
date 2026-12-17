@@ -1,9 +1,9 @@
 cask "hup" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.1.0"
-  sha256 arm:   "42e7c6203162117431674c95c075d6a2011ddaeb3f399471597aa1b206acbc6f",
-         intel: "b174caf9f6d03efe9cbd42ddf9c1ed2206e9a1fc1d872f5c92741f5319522196"
+  version "0.1.1"
+  sha256 arm:   "5d44aa467911957ef677897bad0b8a7e0111f8bfc78b0fbdf88bd735a50a72e9",
+         intel: "11be43c1746ec0eed2ad4b9975e74ce940f5695064ccc2d5b3125f0c5149180b"
 
   url "https://github.com/Yvsleyen00941/Hup/releases/download/v#{version}/Hup-macOS-#{arch}-v#{version}.dmg"
   name "Hup"

@@ -1,6 +1,6 @@
 cask "needle" do
-  version "1.0.0"
-  sha256 "88387a87a4c52df20cdccf851b48fe2dd464cf3f2df7a93314114d9c76178c2b"
+  version "1.0.1"
+  sha256 "20139f4055bab71cba57ad2717a55497116e27b71ceb4ebb445fbfc5d14045f6"
 
   url "https://github.com/Yvsleyen00941/Needle/releases/download/v#{version}/Needle-macOS-v#{version}.zip"
   name "Needle"

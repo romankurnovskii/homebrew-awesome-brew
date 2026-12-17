@@ -1,6 +1,6 @@
 cask "tape" do
-  version "1.0.0"
-  sha256 "21f71f98a0528caf2c3afdb296dde80dcc69cdb289b4f72373d746c13e60ffd2"
+  version "1.0.1"
+  sha256 "743f566a4699479390c6e53dc6d048270c0860a0b630223a93f1ebf07e4aff0d"
 
   url "https://github.com/Yvsleyen00941/Tape/releases/download/v#{version}/Tape-macOS-v#{version}.zip"
   name "Tape"
