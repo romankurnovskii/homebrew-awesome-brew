@@ -1,6 +1,6 @@
 cask "snapapp" do
-  version "0.3.40"
-  sha256 "8841c3b3d83306d3f0faeca6dc8e98a98925099c0c106dfac4817fe7083e6759"
+  version "0.3.41"
+  sha256 "3c0d79fbb1a061799ecde5e219b34025fde682ba22e69d89817d49fe1e78a28d"
 
   url "https://snapapp.im/downloads/snapapp-#{version}-mac.zip"
   name "SnapApp"
