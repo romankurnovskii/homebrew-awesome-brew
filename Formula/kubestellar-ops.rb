@@ -5,21 +5,21 @@
 class KubestellarOps < Formula
   desc "Multi-cluster Kubernetes diagnostics, RBAC analysis, and security checks"
   homepage "https://github.com/kubestellar/kubestellar-mcp"
-  version "0.9.27"
+  version "0.9.28"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/kubestellar/kubestellar-mcp/releases/download/v0.9.27/kubestellar-ops_0.9.27_darwin_amd64.tar.gz"
-      sha256 "6e8b82ebce13dad7f9cb18d51148241bd073378c3a67e5aa35ba3244c5c24a3d"
+      url "https://github.com/kubestellar/kubestellar-mcp/releases/download/v0.9.28/kubestellar-ops_0.9.28_darwin_amd64.tar.gz"
+      sha256 "d30b36d8ede503d876699511d477bc8f86a4bd093b4748bf13f20e06c30ed006"
 
       define_method(:install) do
         bin.install "kubestellar-ops"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/kubestellar/kubestellar-mcp/releases/download/v0.9.27/kubestellar-ops_0.9.27_darwin_arm64.tar.gz"
-      sha256 "82f1dfb648625cb95b6fb30262e6cccd3361d599fc32cee1fa2e66599dc1c4ef"
+      url "https://github.com/kubestellar/kubestellar-mcp/releases/download/v0.9.28/kubestellar-ops_0.9.28_darwin_arm64.tar.gz"
+      sha256 "712c4600bd9d9978465317e6f46d1a3c9f2836dc2517d2c00784cecce56993f1"
 
       define_method(:install) do
         bin.install "kubestellar-ops"
@@ -29,15 +29,15 @@ class KubestellarOps < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kubestellar/kubestellar-mcp/releases/download/v0.9.27/kubestellar-ops_0.9.27_linux_amd64.tar.gz"
-      sha256 "fc0486b7cdbd9c9f9b16bab81c781cf4ac6f6df8e1b66513f000bde2ef55fe97"
+      url "https://github.com/kubestellar/kubestellar-mcp/releases/download/v0.9.28/kubestellar-ops_0.9.28_linux_amd64.tar.gz"
+      sha256 "24f42325e2fb0a176287636f1c9dd8d8bef4d5172dbfdce1b72c15517bd5636f"
       define_method(:install) do
         bin.install "kubestellar-ops"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kubestellar/kubestellar-mcp/releases/download/v0.9.27/kubestellar-ops_0.9.27_linux_arm64.tar.gz"
-      sha256 "9319ed995a94f508be46f0c5690648c4885314632f8ba624c3338521055195c6"
+      url "https://github.com/kubestellar/kubestellar-mcp/releases/download/v0.9.28/kubestellar-ops_0.9.28_linux_arm64.tar.gz"
+      sha256 "1f4c89b0074bf90e5137419e96571335c60c6324e50524b9f4e2b40ca634c756"
       define_method(:install) do
         bin.install "kubestellar-ops"
       end

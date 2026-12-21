@@ -1,11 +1,11 @@
 cask "pos-arm" do
-  version "v1.9.4"
+  version "v1.10.0"
 
-  url "https://github.com/Posnic/POS/releases/download/v1.9.4/Posnic-1.9.4-macos-arm64.dmg"
+  url "https://github.com/Posnic/POS/releases/download/v1.10.0/Posnic-1.10.0-macos-arm64.dmg"
   name "POS-arm"
   desc "Open source, offline-first POS and billing software for retail and restaurant workflows"
   homepage "https://www.posnic.com/"
-  sha256 "91242c78ff3bb74721e3e1b88db0bc3f92000e83c3eea04bb7b140da3cef217c"
+  sha256 "0f9af0110e2b9c767fa35fdf3b77b36756ba25f52e8abe426ae6f4530d0e4eb2"
 
   auto_updates true
 

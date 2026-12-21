@@ -1,11 +1,11 @@
 cask "pos-intel" do
-  version "v1.9.4"
+  version "v1.10.0"
 
-  url "https://github.com/Posnic/POS/releases/download/v1.9.4/Posnic-1.9.4-macos-x64.dmg"
+  url "https://github.com/Posnic/POS/releases/download/v1.10.0/Posnic-1.10.0-macos-x64.dmg"
   name "POS-intel"
   desc "Open source, offline-first POS and billing software for retail and restaurant workflows"
   homepage "https://www.posnic.com/"
-  sha256 "d5caf1675b37128f40daf1e7f91b79d8e6b4d993174a5c2e767ac21c02208c26"
+  sha256 "36ad64dedbe135780c8072b7cbc20c0e37f9d71714328644fcf1c9e11b135fa7"
 
   auto_updates true
 
