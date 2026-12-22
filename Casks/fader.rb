@@ -17,5 +17,7 @@ cask "fader" do
 
   app "Fader.app"
 
+  uninstall quit: "dev.pantafive.fader"
+
   zap trash: "~/Library/Preferences/dev.pantafive.fader.plist"
 end

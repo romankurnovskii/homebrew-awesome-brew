@@ -1,9 +1,9 @@
 cask "mead" do
   arch arm: "arm64", intel: "amd64"
 
-  version "2.6.1"
-  sha256 arm:   "ee4ba7aaa3fd07cd341f924e72fcf028c6f0d1a045b6d1c854769d5667565328",
-         intel: "145643123631761b5221d9a25b64b6703e07def0fc727b6b9c04ae67038faf01"
+  version "2.10.0"
+  sha256 arm:   "98e8e5f8960ac31671a05ad87422b689b08026678512c211d86c5ca062b3e542",
+         intel: "bc441d5a09fbab1d91eec4b1b80929860b7c66a572c916572d5216610934c8da"
 
   url "https://github.com/DaKiLloTh/homebrew-mead/releases/download/v#{version}/mead-v#{version}-macos-#{arch}.dmg"
   name "mead"
@@ -33,7 +33,6 @@ cask "mead" do
 
   caveats do
     <<~EOS
-      mead is in beta: expect the odd bug until it reaches a stable 1.0.
       Report problems at https://github.com/DaKiLloTh/mead/issues
 
       Release notes: https://github.com/DaKiLloTh/mead/releases/tag/v#{version}
