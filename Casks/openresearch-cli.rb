@@ -1,11 +1,11 @@
 cask "openresearch-cli" do
-  version "v0.2.32"
+  version "v0.3.0"
 
-  url "https://github.com/alphaXiv/OpenResearch/releases/download/v0.2.32/OpenResearch.dmg"
+  url "https://github.com/alphaXiv/OpenResearch/releases/download/v0.3.0/OpenResearch.dmg"
   name "openresearch-cli"
   desc "Run parallel research agents with any model"
   homepage "https://github.com/alphaXiv/openresearch-cli"
-  sha256 "b934aacd7fdf6d78eea8be65f9fec78c1d1ec601f3f9f58d14d80a3dd6f1288b"
+  sha256 "053c220a01b86ad0aa4c761d0d54c53a48588b7e9b59bc77aac5a47cffb28403"
 
   auto_updates true
 
