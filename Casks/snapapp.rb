@@ -1,8 +1,9 @@
 cask "snapapp" do
-  version "0.3.44"
-  sha256 "9b53742e7b1a2bf1d1fd8b35549c64bef34a7ab689d561931e8b91bf0e0e2176"
+  version "0.3.45"
+  sha256 "6da169f96c223750f96287e251c04d38cd6dc81eab1191bf040b83024d95f129"
 
-  url "https://snapapp.im/downloads/snapapp-#{version}-mac.zip"
+  url "https://github.com/founden-bot/snapapp/releases/download/v#{version}/snapapp-#{version}-mac.zip",
+      verified: "github.com/founden-bot/snapapp/"
   name "SnapApp"
   desc "Native Mac snipping tool for screenshots, arrows, blur, redaction, and OCR"
   homepage "https://snapapp.im/"
