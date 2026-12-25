@@ -1,11 +1,11 @@
 cask "akou" do
-  version "v1.8.3"
+  version "v1.9.0"
 
-  url "https://github.com/GeiserX/akou/releases/download/v1.8.3/akou-1.8.3-macos-arm64.dmg"
+  url "https://github.com/GeiserX/akou/releases/download/v1.9.0/akou-1.9.0-macos-arm64.dmg"
   name "akou"
   desc "Call and meeting recorder that transcribes on the machine, with speaker labels"
   homepage "https://github.com/GeiserX/akou"
-  sha256 "1ac06476506c7c14c8485c88e5a6280da7cbb47d8e1c418ff57e5e7d87567517"
+  sha256 "7aa1811da163af0d8368f0418c5ca0ac250d421abc62226e037b2fcbe58e80da"
 
   auto_updates true
 
