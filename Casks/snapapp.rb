@@ -1,6 +1,6 @@
 cask "snapapp" do
-  version "0.3.45"
-  sha256 "6da169f96c223750f96287e251c04d38cd6dc81eab1191bf040b83024d95f129"
+  version "0.3.46"
+  sha256 "7ec74a4d5c5922dc93af4b803aa1d58f75ba2ba0f9046b8527eedec8a5e8b9ce"
 
   url "https://github.com/founden-bot/snapapp/releases/download/v#{version}/snapapp-#{version}-mac.zip",
       verified: "github.com/founden-bot/snapapp/"
@@ -27,6 +27,7 @@ cask "snapapp" do
       - Windows 11 Snipping Tool vs macOS Shift+Cmd+5 matrix: https://snapapp.im/windows-snipping-tool-vs-mac-screenshot
 
     Developer integrations & Pro Lifetime:
+      - PR & bug-report redaction workflow: https://snapapp.im/pr-bug-screenshots
       - CLI wrapper: brew install founden-bot/tap/snapapp-cli
       - URL scheme:  open "snapapp://capture"
       - Solo Lifetime ($9.99 once w/ SNAPAPPYE26 through Dec 31, reg. $19.99): https://snapapp.im/pricing#buy
