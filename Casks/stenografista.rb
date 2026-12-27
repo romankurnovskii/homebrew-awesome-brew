@@ -1,6 +1,6 @@
 cask "stenografista" do
-  version "1.33.4"
-  sha256 "1dad0d4a62f9aa39ca695385ef1c0998bdefca7d82af25e356f0ea327c9ef1cf"
+  version "1.33.5"
+  sha256 "df8f0688ac2f5fc270945cccf8f4637876c28a29c6db847d3190a0bae4fd3316"
 
   url "https://github.com/pantafive/stenografista/releases/download/v#{version}/Stenografista.dmg",
       verified: "github.com/pantafive/stenografista/"

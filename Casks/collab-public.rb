@@ -1,11 +1,11 @@
 cask "collab-public" do
-  version "v0.9.1"
+  version "v0.9.2"
 
-  url "https://github.com/collabs-inc/collab-public/releases/download/v0.9.1/Collaborator-0.9.1-x64-mac.zip"
+  url "https://github.com/collabs-inc/collab-canvas/releases/download/v0.9.2/Collaborator-0.9.2-x64-mac.zip"
   name "collab-public"
   desc "Collaborator is a place to create with agents www.collaborator.bot"
   homepage "https://github.com/collaborator-ai/collab-public"
-  sha256 "e92b47d622a7c2bb3d690595d982b2852b8b7abea7563ed980fbd6f2543f8b8d"
+  sha256 "387c82c07304018ee50edddcbaece0cff4da08253538ca45c63352ca6f182b8f"
 
   auto_updates true
 
