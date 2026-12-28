@@ -1,6 +1,6 @@
 cask "snapapp" do
-  version "0.3.48"
-  sha256 "f3840d6469ff0171776ad04554cf6381f5909e1fa9858aa8b7a53f30b7bf6ef9"
+  version "0.3.49"
+  sha256 "315d0932b28bb7f74c26965b17fe3388ff310791b0617908a56e1d03be048583"
 
   url "https://github.com/founden-bot/snapapp/releases/download/v#{version}/snapapp-#{version}-mac.zip",
       verified: "github.com/founden-bot/snapapp/"
@@ -31,7 +31,7 @@ cask "snapapp" do
       - CLI wrapper: brew install founden-bot/tap/snapapp-cli
       - URL scheme:  open "snapapp://capture"
       - Solo Lifetime ($9.99 once w/ SNAPAPPYE26 through Dec 31, reg. $19.99): https://snapapp.im/pricing#buy
-      - Team Packs ($149 for 5 Macs / $299 Unlimited): https://snapapp.im/teams
+      - Team Packs ($79 for 5 Macs / $299 Unlimited): https://snapapp.im/teams
   EOS
 
   zap trash: [
