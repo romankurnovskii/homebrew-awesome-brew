@@ -5,23 +5,23 @@ class Solidping < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/solidping/solidping/releases/download/v0.78.1/solidping-darwin-arm64.gz"
-      sha256 "e88a9d125bba2c674f9e4c6a7902e5211d3ba56532a6456c1e143219dbde957e"
+      url "https://github.com/solidping/solidping/releases/download/v0.80.0/solidping-darwin-arm64.gz"
+      sha256 "ba7f00b945109fc597a20c5b7e0bbe04f5e2af5aeef02db7a8649b9f0a1ff798"
     end
     on_intel do
-      url "https://github.com/solidping/solidping/releases/download/v0.78.1/solidping-darwin-amd64.gz"
-      sha256 "a28563195df91f7abc40b23b45a3c1fd8e07d9face6d70446af871357f8f9dd8"
+      url "https://github.com/solidping/solidping/releases/download/v0.80.0/solidping-darwin-amd64.gz"
+      sha256 "b25d63c81a36adc4d15b40e58bfb113acb919d4dee47e2dee97cf6f109b060da"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/solidping/solidping/releases/download/v0.78.1/solidping-linux-arm64.gz"
-      sha256 "3d60fd0e1ff8406629eb507decde6e5c80e028af601a492f79c57651250e0d76"
+      url "https://github.com/solidping/solidping/releases/download/v0.80.0/solidping-linux-arm64.gz"
+      sha256 "e34d3f876aa5e3c574a14360c6ad9e40dce0d5fd3ac75630b3dda4eca6252b97"
     end
     on_intel do
-      url "https://github.com/solidping/solidping/releases/download/v0.78.1/solidping-linux-amd64.gz"
-      sha256 "633dd882944c70a35b6c09b8c157efd786615d9533abbccdb5711aa0fdebe3cd"
+      url "https://github.com/solidping/solidping/releases/download/v0.80.0/solidping-linux-amd64.gz"
+      sha256 "aae9db3dd299b326dae6e1a898c05b7a283352f68f4f987f406b92293c5a88e0"
     end
   end
 
