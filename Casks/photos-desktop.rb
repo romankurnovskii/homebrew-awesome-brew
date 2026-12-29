@@ -1,11 +1,11 @@
 cask "photos-desktop" do
-  version "v2.0.0"
+  version "v2.0.1"
 
-  url "https://github.com/ente/photos-desktop/releases/download/v2.0.0/ente-2.0.0-universal.dmg"
+  url "https://github.com/ente/photos-desktop/releases/download/v2.0.1/ente-2.0.1-universal.dmg"
   name "photos-desktop"
   desc "Desktop app for ente Photos"
   homepage "https://github.com/ente-io/photos-desktop"
-  sha256 "8a7c1953abcabd0089501ec0d844cc2fd8cfdf5fca5f4fcaa3b84fae72c127a7"
+  sha256 "ff4ab355b8af84ce2fe386769a280607a079c0e6e50ea3f7492c8a7370e87c2c"
 
   auto_updates true
 
