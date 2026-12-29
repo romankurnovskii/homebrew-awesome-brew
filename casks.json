@@ -732,6 +732,10 @@
     {
       "description": "SnapApp, a native Mac snipping tool (capture an area, then arrows, text, blur and OCR), and Yap, offline on-device dictation for Apple silicon",
       "repo": "https://github.com/founden-bot/homebrew-tap"
+    },
+    {
+      "description": "Official MIT-licensed Homebrew Cask tap for Chroma Audio Universal macOS AUv2 and VST3 audio plugins (Apple Silicon M1 to M4 and Intel), including permanently free ChromaWidener and published SHA-256 checksums",
+      "repo": "https://github.com/haidood/homebrew-chroma-audio"
     }
   ],
   "skip": [
