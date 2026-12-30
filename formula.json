@@ -35,6 +35,10 @@
     {
       "repo": "https://github.com/seifip/homebrew-kilobat",
       "description": "GPL-3.0-only macOS network diagnostic CLI, keyboard menu and local MCP; source build needs Xcode 16+"
+    },
+    {
+      "repo": "https://github.com/Liebreich-Software/homebrew-tap",
+      "description": "xrechnung-cli: MIT-licensed, zero-egress CLI validator for German XRechnung 3.0.2 (UBL/CII), ZUGFeRD 2.3 PDFs & EN 16931 (brew install Liebreich-Software/tap/xrechnung-cli)"
     }
   ],
   "skip": [
