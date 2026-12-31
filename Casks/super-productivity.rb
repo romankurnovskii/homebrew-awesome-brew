@@ -1,11 +1,11 @@
 cask "super-productivity" do
-  version "v20.4.0"
+  version "v21.0.0"
 
-  url "https://github.com/super-productivity/super-productivity/releases/download/v20.4.0/superProductivity-universal.dmg"
+  url "https://github.com/super-productivity/super-productivity/releases/download/v21.0.0/superProductivity-universal.dmg"
   name "super-productivity"
   desc "Super Productivity is an advanced todo list app with integrated Timeboxing and time tracking capabilities. It also comes with integrations for Jira, Gitlab, GitHub and Open Project."
   homepage "https://github.com/johannesjo/super-productivity"
-  sha256 "e71ef79938180fc047d5b96f956100c6d8298286762e49dc69cd6a4ab153e021"
+  sha256 "ff70408b54896de3b97145eb25a0bf10a1d24bdedbb540d9188acc8cd3393465"
 
   auto_updates true
 
