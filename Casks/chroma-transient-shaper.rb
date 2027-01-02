@@ -36,8 +36,8 @@ cask "chroma-transient-shaper" do
     In Logic Pro, run `killall -9 AudioComponentRegistrar` if the AU does not appear right away.
 
     More from Chroma Audio (one-time licenses, zero subscriptions, zero iLok):
-      Indie Mix Pack ($5): https://chroma-cdn.chromaaudio.workers.dev/buy?sku=CHRM-SUPPORTER-5
-      Complete Suite ($15): https://chroma-cdn.chromaaudio.workers.dev/buy
+      Indie Mix Pack ($5): https://chromaaudiosuite.com/buy?sku=CHRM-SUPPORTER-5
+      Complete Suite ($15): https://chromaaudiosuite.com/buy
       Studio Discord: https://discord.gg/PkSZBJ6uTU
   EOS
 end

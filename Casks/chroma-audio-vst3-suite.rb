@@ -78,8 +78,8 @@ cask "chroma-audio-vst3-suite" do
       brew install --cask --no-quarantine chroma-audio-vst3-suite
 
     Licensing (5 plugins free forever; 14-day trial on paid plugins, zero iLok):
-      New Year Studio Pass ($0): https://chroma-cdn.chromaaudio.workers.dev/pass
-      Indie Mix Pack ($5):       https://chroma-cdn.chromaaudio.workers.dev/buy?sku=CHRM-SUPPORTER-5
-      Complete Suite ($15):      https://chroma-cdn.chromaaudio.workers.dev/buy
+      New Year Studio Pass ($0): https://chromaaudiosuite.com/pass
+      Indie Mix Pack ($5):       https://chromaaudiosuite.com/buy?sku=CHRM-SUPPORTER-5
+      Complete Suite ($15):      https://chromaaudiosuite.com/buy
   EOS
 end
